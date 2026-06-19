@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#21293a69;
+        background-image:url(./background.jpg);
+        background-repeat: no-repeat;
+      background-size: cover;
+background-position: center;
+    padding:20px;
+}
+
+.container{
+        justify-items: center;
+    width:420px;
+    background-image: linear-gradient(to top , #00214e , #69c4d4  , #d6e22f ,  #177953 );
+    padding:35px;
+    border-radius:24px;
+    text-align: center ;
+    border: 3px solid rgb(26, 1, 59);
+    transition:.5s;
+}
+
+.container:hover{
+    transform:translateX(-10px);
+    border: 3px solid rgb(244, 243, 247);
+        background-image: linear-gradient(to bottom, #00214e , #69c4d4 , #d6e22f ,  #177953 );
+
+
+}
+
+h1{
+    color:white;
+    font-size:2rem;
+    margin-bottom:25px;
+    letter-spacing:2px;
+}
+
+#ColorPicker{
+    width:110px;
+    height:100px;
+    border: 2px solid black;
+    border-radius: 50%;
+    background:none;
+    cursor:pointer;
+    transition:.4s;
+}
+
+#ColorPicker:hover{
+    transform:scale(1.1);
+}
+
+
+#ColorPicker::-webkit-color-swatch-wrapper{
+    padding:0;
+}
+
+p{
+    color:#ffffff;
+    margin:20px 0;
+    font-size:17px;
+    font-weight: bolder;
+}
+
+#colorCode{
+    color:#083770;
+    font-weight:600;
+}
+
+#box{
+    width:60%;
+    height:160px;
+    border-radius:20px;
+    background:#faf7f7;
+    transition:.4s;
+    position:relative;
+    overflow:hidden;
+    text-align: center;
+}
+
+#box::before{
+    content:"";
+    position:absolute;
+    top:-50%;
+    left:-50%;
+    width:100%;
+    height:100%;
+    background:linear-gradient(
+        transparent,
+        rgb(255, 255, 255),
+        transparent
+    );
+    transform:rotate(25deg);
+    transition:.8s;
+}
+
+#box:hover::before{
+    left:100%;
+}
+
+#box:hover{
+    transform:scale(1.02);
+}
+
+@media(max-width:480px){
+    .container{
+        width:100%;
+        padding:25px;
+    }
+
+    h1{
+        font-size:1.6rem;
+    }
+}
